@@ -1,5 +1,7 @@
 # AMD ROCm / Kubernetes Inference Router & Chatbot
 
+[![GitMCP](https://img.shields.io/endpoint?url=https://gitmcp.io/badge/AnticipatedD/MyGravatar)](https://gitmcp.io/AnticipatedD/MyGravatar)
+
 ## Overview
 An enterprise-grade reference toolkit for AMD ROCm GPU environment verification, Kubernetes vLLM deployment orchestration, and intelligent tool-routing for LLM backends.
 
